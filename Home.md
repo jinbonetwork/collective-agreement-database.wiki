@@ -1,5 +1,5 @@
 # 시스템 개요
-![시스템 개요](/jinbonetwork/collective-agreement-database/document/images/1.jpg)
+![시스템 개요](https://github.com/jinbonetwork/collective-agreement-database/blob/master/document/images/1.jpg?raw=true)
 
 ## 1. 조직관리 시스템
 
