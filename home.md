@@ -3,8 +3,8 @@
 > 이 시스템 구축은 전국공공운수노조의 요청에 의해 진보넷이 제작하였습니다. 하지만 범용적인 단협데이터베이스 시스템을 지향하여 만들어졌습니다.
 >
 >이 시스템이 필요한 모든 단체는 소스를 사용하여 구축할 수 있으며, 시스템을 업그레이 하실 수 있습니다.
->* github의 fork 하여 작업하는 것도 허용합니다.
->* 이 프로젝트를 직접 업그레이드 하실 수도 있습니다. 그럴경우 개발자 참여 신청을 truesig@jinbo.net 으로 해주세요.
+>* 이 프로젝트를 fork 하여 새프로젝트로 만드는 것도 허용합니다.
+>* 이 프로젝트에 직접 참여 하실 수도 있습니다. 그럴경우 개발자 참여 신청을 truesig@jinbo.net 으로 해주세요.
 >
 >이 문서는 단체협약 데이터베이스 시스템 구축을 위해 현재까지 사용되었던 모든 기술문서들입니다.
 
@@ -26,3 +26,4 @@
 1. [시스템 요구사항](https://github.com/jinbonetwork/collective-agreement-database/wiki/1.-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
 2. [framework 설계](https://github.com/jinbonetwork/collective-agreement-database/wiki/2.-framework-%EC%84%A4%EA%B3%84)
 3. [조직관리시스템](https://github.com/jinbonetwork/collective-agreement-database/wiki/3.-%EC%A1%B0%EC%A7%81%EA%B4%80%EB%A6%AC%EC%8B%9C%EC%8A%A4%ED%85%9C)
+4. [회원관리시스템](https://github.com/jinbonetwork/collective-agreement-database/wiki/4.-%ED%9A%8C%EC%9B%90%EA%B4%80%EB%A6%AC%EC%8B%9C%EC%8A%A4%ED%85%9C)
