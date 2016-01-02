@@ -29,3 +29,4 @@
 4. [조직관리시스템](https://github.com/jinbonetwork/collective-agreement-database/wiki/4.-%EC%A1%B0%EC%A7%81%EA%B4%80%EB%A6%AC%EC%8B%9C%EC%8A%A4%ED%85%9C)
 5. [회원관리시스템](https://github.com/jinbonetwork/collective-agreement-database/wiki/5.-%ED%9A%8C%EC%9B%90%EA%B4%80%EB%A6%AC%EC%8B%9C%EC%8A%A4%ED%85%9C)
 6. [단체협약 DB 시스템](https://github.com/jinbonetwork/collective-agreement-database/wiki/6.-%EB%8B%A8%EC%B2%B4%ED%98%91%EC%95%BD-DB-%EC%8B%9C%EC%8A%A4%ED%85%9C)
+7. [로그 및 통계 시스템](https://github.com/jinbonetwork/collective-agreement-database/wiki/7.-%EB%A1%9C%EA%B7%B8-%EB%B0%8F-%ED%86%B5%EA%B3%84-%EC%8B%9C%EC%8A%A4%ED%85%9C)
