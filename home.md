@@ -24,7 +24,7 @@
 
 ## 4. 목차
 1. [시스템 요구사항](https://github.com/jinbonetwork/collective-agreement-database/wiki/1.-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
-2. [framework 설계](https://github.com/jinbonetwork/collective-agreement-database/wiki/2.-framework-%EC%84%A4%EA%B3%84)
+2. [시스템 설계](https://github.com/jinbonetwork/collective-agreement-database/wiki/2.-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%84%A4%EA%B3%84)
 3. [필드관리 및 Taxonomy 시스템](https://github.com/jinbonetwork/collective-agreement-database/wiki/3.-%ED%95%84%EB%93%9C%EA%B4%80%EB%A6%AC-%EB%B0%8F-Taxonomy-%EC%8B%9C%EC%8A%A4%ED%85%9C)
 4. [조직관리시스템](https://github.com/jinbonetwork/collective-agreement-database/wiki/4.-%EC%A1%B0%EC%A7%81%EA%B4%80%EB%A6%AC%EC%8B%9C%EC%8A%A4%ED%85%9C)
 5. [회원관리시스템](https://github.com/jinbonetwork/collective-agreement-database/wiki/5.-%ED%9A%8C%EC%9B%90%EA%B4%80%EB%A6%AC%EC%8B%9C%EC%8A%A4%ED%85%9C)
